@@ -1,0 +1,124 @@
+{
+  "targets": {
+    "web": {
+      "px_per_m": [
+        1,
+        2
+      ]
+    },
+    "print": {
+      "px_per_m": [
+        300,
+        1
+      ]
+    }
+  },
+  "placements": [
+    {
+      "id": "west",
+      "tile": "end",
+      "verified": "W"
+    },
+    {
+      "id": "east",
+      "tile": "end",
+      "verified": "E",
+      "mirror": true
+    }
+  ],
+  "world": {
+    "aisle_required": [
+      3,
+      1
+    ],
+    "illustrated_edges": [
+      [
+        1,
+        1
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "boundary": [
+      "west",
+      "east"
+    ]
+  },
+  "holders": [
+    {
+      "ref": "B1",
+      "seat": "west.a"
+    },
+    {
+      "ref": "B2",
+      "seat": "east.a"
+    }
+  ],
+  "changes": [
+    {
+      "kind": "marker_only",
+      "seat": "west.a",
+      "display": "14"
+    },
+    {
+      "kind": "geometry",
+      "seat": "east.a",
+      "move": [
+        7,
+        3
+      ]
+    },
+    {
+      "kind": "replace",
+      "old": "east.a",
+      "options": [
+        "east.wheel",
+        "west.a"
+      ]
+    }
+  ],
+  "staging": [
+    [
+      "east.a",
+      [
+        2,
+        3
+      ]
+    ],
+    [
+      "east.wheel",
+      [
+        2,
+        3
+      ]
+    ]
+  ],
+  "geometry_alternatives": [
+    {
+      "id": "shared-gap",
+      "sections": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "width_required": 3
+    },
+    {
+      "id": "independent",
+      "sections": [
+        [
+          8,
+          12
+        ]
+      ],
+      "width_required": 3
+    }
+  ]
+}

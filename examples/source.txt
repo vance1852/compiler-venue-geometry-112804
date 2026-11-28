@@ -1,0 +1,5 @@
+tile end(width) { seat a at (4,3) extent (1,1); clear corridor rect (0,0,2,9); anchor wheel at (2,3) }
+place west = end(8) at (0,0)
+place east = mirror end(8) at (8,0)
+reserve aisle east.corridor + west.corridor
+publish clicks, print
